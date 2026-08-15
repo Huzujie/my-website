@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="黑奴创造营 AI 智能体工作台">
+  <title>黑奴创造营</title>
+  <link rel="stylesheet" href="web.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/app-logo.png" alt="黑奴创造营 Logo">
+        <div><strong>黑奴创造营</strong><span>AI 智能体工作台</span></div>
+      </div>
+      <div class="top-actions">
+        <button class="icon-button" id="recentButton" title="最近对话">◷<span id="recentCount">0</span></button>
+        <button class="profile-button" id="profileButton">小白</button>
+      </div>
+    </header>
+
+    <section class="hero-band">
+      <img src="assets/banner-xiaobai-ai-military.jpg" alt="黑奴AI创作营">
+      <div class="hero-copy"><span>小白</span><b>黑奴AI创作营</b></div>
+    </section>
+
+    <section class="workspace-head">
+      <div>
+        <p class="eyebrow">AI ADVISOR WORKSPACE</p>
+        <h1>选择一个智能体，开始推进今天的工作</h1>
+      </div>
+      <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="搜索智能体、场景或能力"></label>
+    </section>
+
+    <nav class="filters" id="filters" aria-label="智能体分类"></nav>
+    <section class="agent-grid" id="agentGrid" aria-live="polite"></section>
+    <div class="empty-state" id="emptyState" hidden>没有找到匹配的智能体</div>
+  </main>
+
+  <dialog id="chatDialog" class="chat-dialog">
+    <div class="dialog-head"><div><span class="eyebrow">CURRENT ADVISOR</span><h2 id="chatTitle"></h2></div><button class="close-button" id="closeChat">×</button></div>
+    <div class="chat-log" id="chatLog"><div class="assistant-bubble">你好，我是小白。告诉我你现在想推进的目标，我会帮你拆成下一步动作。</div></div>
+    <form class="chat-form" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="输入你的问题"><button type="submit">发送</button></form>
+  </dialog>
+
+  <dialog id="profileDialog" class="profile-dialog">
+    <button class="close-button" id="closeProfile">×</button>
+    <img src="assets/app-logo.png" alt="小白" class="profile-avatar">
+    <h2>小白</h2><p>黑奴创造营 AI 工作台</p>
+    <div class="profile-stats"><span><b id="favoriteCount">0</b>常用智能体</span><span><b id="dialogCount">0</b>段对话</span></div>
+  </dialog>
+  <script src="web.js"></script>
+</body>
+</html>
